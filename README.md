@@ -1,4 +1,4 @@
-[18:32, 17/12/2026] Chaitrali Ugale: #include <Servo.h>
+ #include <Servo.h>
 
 // Pin Definitions
 const int IR_SENSOR_PIN = 2;        // IR obstacle sensor (detects waste)
@@ -62,4 +62,4 @@ void loop() {
     delay(1500); // Cooldown before next detection
   }
 }
-[23:19, 17/12/2026] Maharudra Bhange WCE AIML: Motor bigdly
+
